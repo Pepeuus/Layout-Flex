@@ -1,0 +1,66 @@
+html {
+    width: 100%;
+    height: 100%;
+}
+
+body {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2%;
+    justify-content: center;
+}
+
+#a1 {
+    background-color: chartreuse;
+    width: 70%;
+    height: 20%;
+}
+
+#a2 {
+    background-color: blueviolet;
+    width: 25%;
+    height: 20%;
+}
+
+#a3 {
+    background-color: blue;
+    width: 25%;
+    height: 55%;
+}
+
+#a4 {
+    background-color: antiquewhite;
+    width: 70%;
+    height: 55%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+#a5 {
+    background-color: brown;
+    width: 97%;
+    height: 20%;
+}
+
+#b1 {
+    background-color: darkmagenta;
+    width: 35%;
+    height: 40%;
+    margin: 5%;
+}
+
+#b2 {
+    background-color: darkgoldenrod;
+    width: 35%;
+    height: 40%;
+    margin: 5%;
+}
+
+#b3 {
+    background-color: crimson;
+    width: 90%;
+    height: 30%;
+}
